@@ -1,0 +1,30 @@
+# Local build products and caches
+/.build/
+/output/
+/packer_cache/
+*.ova
+*.ovf
+*.vmdk
+*.mf
+*.nvram
+*.iso
+*.rpm
+*.tar
+*.tar.gz
+
+# Local credentials and configuration
+*.pkrvars.hcl
+*.pkrvars.json
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+/config/secrets.pkrvars.hcl
+
+# Local artifacts and diagnostics
+__pycache__/
+*.log
+.DS_Store
+/artifacts/*
+!/artifacts/.keep

@@ -1,0 +1,14 @@
+[Unit]
+Description=Configure the VCF Salt appliance from its OVF environment
+Wants=vmtoolsd.service NetworkManager.service
+After=vmtoolsd.service NetworkManager.service
+ConditionPathExists=!/var/lib/vcf-salt/configured
+
+[Service]
+Type=oneshot
+UMask=0077
+TimeoutStartSec=40min
+ExecStart=/usr/bin/python3.12 /opt/vcf-salt/firstboot.py
+
+[Install]
+WantedBy=multi-user.target

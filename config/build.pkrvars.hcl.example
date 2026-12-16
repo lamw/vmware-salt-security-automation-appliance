@@ -1,0 +1,22 @@
+rhel_iso               = "artifacts/rhel-8.10-x86_64-dvd.iso"
+rhel_iso_checksum      = "sha256:9b3c8e31bc2cdd2de9cf96abb3726347f5840ff3b176270647b3e66639af291b"
+salt_installer_archive = "artifacts/VMware_Salt_RaaS-8.18.4-25875225.el8_Installer.tar.gz"
+salt_minion_bundle     = "artifacts/salt-3008.5-bundle.tar"
+
+# Set these if you change the matching installer or bundle.
+salt_raas_version   = "8.18.4-25875225"
+salt_bundle_version = "3008.5"
+
+# rhel_datastore_iso = "[nfs] ISO/rhel-8.10-x86_64-dvd.iso"
+# vcenter_server     = "vc01.vcf.lab"
+# vcenter_username   = "administrator@vsphere.local"
+  vcenter_password   = ""
+# datacenter         = "VCF-Datacenter"
+# cluster            = "VCF-Mgmt-Cluster"
+# resource_pool      = ""
+# datastore          = "vsanDatastore"
+# build_network      = "DVPG_FOR_WORKLOADS"
+# build_id           = "retry-1"
+
+root_ssh_private_key_file = ".build/packer"
+root_ssh_public_key_file  = ".build/packer.pub"
